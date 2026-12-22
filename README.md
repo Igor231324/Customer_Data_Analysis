@@ -1,4 +1,5 @@
 Customer Shopping Behavior Analysis
+
 📌 Overview
 This project demonstrates an end-to-end data analytics workflow, transforming raw customer shopping data into actionable business insights. The analysis covers data ingestion and cleaning in Python, exploratory data analysis (EDA), database management and querying using SQL (PostgreSQL), interactive dashboard creation in Power BI, and the delivery of a comprehensive report and presentation.
 
